@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Politique de confidentialité — Ferméo</title>
+    <meta name="description" content="Politique de confidentialité complète de Ferméo : collecte, utilisation, isolation, sécurité, conformité Google OAuth et suppression des données." />
+    <link rel="canonical" href="https://ferm-eo.cv/confidentialite" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ferméo" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://ferm-eo.cv/confidentialite" />
+    <meta property="og:title" content="Politique de confidentialité — Ferméo" />
+    <meta property="og:description" content="Comment Ferméo (édité par Nodexia) protège, isole et sécurise vos données agricoles et vos informations de connexion Google." />
+    <meta property="og:image" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+    <meta property="og:image:secure_url" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ferméo — Logiciel de gestion agricole hors ligne sur Android, Windows et Web" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Politique de confidentialité — Ferméo" />
+    <meta name="twitter:description" content="Protection des données personnelles, isolation par ferme et conformité aux règles des services API Google." />
+    <meta name="twitter:image" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+
+    <style>
+      .legal-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+      .legal-pill { display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); font-size: 13px; font-weight: 600; color: var(--text-muted); }
+      .legal-pill i { color: var(--accent); font-size: 16px; }
+      .legal-layout { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 36px; align-items: start; }
+      .legal-toc { position: sticky; top: 98px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 22px 20px; }
+      .legal-toc-title { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+      .legal-toc nav { display: flex; flex-direction: column; gap: 6px; }
+      .legal-toc a { text-decoration: none; font-size: 13.5px; font-weight: 600; color: var(--text-muted); padding: 7px 10px; border-radius: 10px; transition: background 180ms var(--ease), color 180ms var(--ease); }
+      .legal-toc a:hover { background: var(--accent-soft); color: var(--accent); }
+      .legal-articles { display: flex; flex-direction: column; gap: 22px; }
+      .legal-card { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 32px 30px; scroll-margin-top: 96px; }
+      .legal-card-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+      .legal-num { width: 38px; height: 38px; border-radius: 12px; background: var(--accent-soft); color: var(--accent); font-family: var(--font-display); font-weight: 700; font-size: 16px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+      .legal-card h2 { margin: 0; font-size: clamp(21px, 2.2vw, 26px); }
+      .legal-card p { margin: 0 0 14px; color: var(--text-muted); font-size: 15.5px; }
+      .legal-card p:last-child, .legal-card .clean-list:last-child { margin-bottom: 0; }
+      .legal-card code { background: var(--bg); border: 1px solid var(--border); padding: 2px 7px; border-radius: 6px; font-size: 13.5px; color: var(--text); }
+      .legal-card a { color: var(--accent); font-weight: 600; text-decoration: underline; }
+      .legal-callout { margin-top: 16px; padding: 18px 20px; border-radius: 16px; background: var(--accent-soft); border: 1px solid rgba(26, 107, 60, 0.22); color: var(--forest); font-size: 14.5px; }
+      .legal-callout strong { color: var(--forest); }
+      @media (max-width: 900px) {
+        .legal-layout { grid-template-columns: 1fr; gap: 24px; }
+        .legal-toc { position: static; }
+        .legal-card { padding: 24px 20px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header light-page" id="siteHeader">
+      <div class="nav-inner">
+        <a href="/" class="brand">
+          <img src="assets/favicon.svg" alt="Ferméo" width="34" height="34" style="border-radius: 9px;" />
+          <span>Ferméo</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigation">
+          <a href="/">Accueil</a>
+          <a href="/fonctionnement">Comment ça marche</a>
+          <a href="/a-propos">À propos</a>
+          <a href="/#telecharger">Télécharger</a>
+          <a href="/contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="https://app.ferm-eo.cv" class="btn" style="min-height:40px;padding:0 18px;">Connexion</a>
+          <a href="https://app.ferm-eo.cv" class="btn btn-lime" style="min-height:40px;padding:0 18px;">Démarrer</a>
+        </div>
+        <button type="button" class="hamburger-btn" id="menuOpenBtn" aria-label="Ouvrir le menu">
+          <i class="ph ph-list" style="font-size: 22px;"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div>
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <a href="/" class="brand" style="color:#F3EDE4;">
+            <img src="assets/favicon.svg" alt="Ferméo" width="32" height="32" style="border-radius:8px;" />
+            <span>Ferméo</span>
+          </a>
+          <button type="button" class="hamburger-btn" id="menuCloseBtn" aria-label="Fermer le menu" style="color:#F3EDE4;">
+            <i class="ph ph-x" style="font-size: 22px;"></i>
+          </button>
+        </div>
+        <div class="mobile-drawer-links">
+          <a href="/">Accueil</a>
+          <a href="/fonctionnement">Comment ça marche</a>
+          <a href="/a-propos">À propos</a>
+          <a href="/#telecharger">Télécharger</a>
+          <a href="/contact">Contact</a>
+          <a href="/confidentialite">Confidentialité</a>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <a href="https://app.ferm-eo.cv" class="btn btn-lime" style="width:100%;">Ouvrir l’application</a>
+      </div>
+    </div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Confidentialité &amp; protection des données</span>
+          <h1>Politique de confidentialité de Ferméo</h1>
+          <p>Vos chiffres de ventes, votre cheptel, vos stocks et vos comptes d’équipe vous appartiennent. Cette page détaille exactement quelles données sont collectées, comment elles sont protégées et comment demander leur suppression.</p>
+          <div class="legal-meta">
+            <span class="legal-pill"><i class="ph-duotone ph-calendar-blank"></i> Mise à jour : 21 décembre 2026</span>
+            <span class="legal-pill"><i class="ph-duotone ph-buildings"></i> Éditeur : Nodexia (nodexia.cv)</span>
+            <span class="legal-pill"><i class="ph-duotone ph-shield-check"></i> Conforme Google API Limited Use</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white">
+        <div class="container grid-3">
+          <article class="feature-card reveal">
+            <div class="icon-chip"><i class="ph-duotone ph-lock-key"></i></div>
+            <h3>Isolation par ferme</h3>
+            <p>Chaque exploitation dispose d’un espace privé cloisonné côté serveur. Aucune ferme ne peut accéder aux données d’une autre.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-chip"><i class="ph-duotone ph-google-logo"></i></div>
+            <h3>Accès Google minimal</h3>
+            <p>La connexion Google utilise uniquement votre nom, votre e-mail et votre identifiant pour sécuriser l’accès — jamais vos mails ni vos fichiers.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-chip"><i class="ph-duotone ph-trash"></i></div>
+            <h3>Contrôle &amp; suppression</h3>
+            <p>Supprimez votre compte ou toute votre exploitation directement depuis Paramètres dans l’application, ou sur simple demande par e-mail.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container legal-layout">
+          <aside class="legal-toc" aria-label="Sommaire de la politique">
+            <p class="legal-toc-title">Sommaire</p>
+            <nav>
+              <a href="#article-1">1. Responsable du traitement</a>
+              <a href="#article-2">2. Données collectées</a>
+              <a href="#article-3">3. Finalités d’utilisation</a>
+              <a href="#article-4">4. Données API Google</a>
+              <a href="#article-5">5. Partage &amp; hébergement</a>
+              <a href="#article-6">6. Sécurité &amp; hors ligne</a>
+              <a href="#article-7">7. Durée de conservation</a>
+              <a href="#article-8">8. Vos droits &amp; suppression</a>
+              <a href="#article-9">9. Mineurs &amp; mises à jour</a>
+              <a href="#article-10">10. Contact confidentialité</a>
+            </nav>
+          </aside>
+
+          <div class="legal-articles">
+            <article class="legal-card reveal" id="article-1">
+              <div class="legal-card-head"><span class="legal-num">01</span><h2>Présentation et responsable du traitement</h2></div>
+              <p>La présente politique de confidentialité décrit la manière dont l’application <strong>Ferméo</strong> (accessible sur le Web via <code>https://ferm-eo.cv</code> et <code>https://app.ferm-eo.cv</code>, ainsi que sur Android et Windows), développée et exploitée par <strong>Nodexia</strong> (<a href="https://nodexia.cv" target="_blank" rel="noopener noreferrer">nodexia.cv</a>), collecte, utilise, stocke, sécurise et supprime vos données personnelles.</p>
+              <p>Pour toute question concernant le traitement de vos données, contactez <a href="mailto:contact@ferm-eo.cv">contact@ferm-eo.cv</a> ou via notre page <a href="/contact">Contact</a>.</p>
+            </article>
+
+            <article class="legal-card reveal" id="article-2">
+              <div class="legal-card-head"><span class="legal-num">02</span><h2>Données collectées</h2></div>
+              <p>Ferméo collecte exclusivement les informations nécessaires au bon fonctionnement de votre espace de gestion agricole :</p>
+              <ul class="clean-list">
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Authentification Google (Google OAuth / Firebase Auth) :</strong> uniquement les champs d’application de base (<code>openid</code>, <code>email</code>, <code>profile</code>) : votre nom d’affichage, votre adresse e-mail et votre identifiant unique.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Inscription par e-mail :</strong> nom complet, adresse e-mail, nom d’exploitation, devise et condensat chiffré (hash) du mot de passe.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Données d’exploitation agricole :</strong> cheptel, soins vétérinaires, stocks, mouvements, ventes, dépenses, carnet clients, commandes, modules personnalisés, photos justificatives et comptes d’équipe.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Données techniques et support :</strong> identifiant technique de l’appareil pour la synchronisation hors ligne, version installée et messages transmis au support.</span></li>
+              </ul>
+            </article>
+
+            <article class="legal-card reveal" id="article-3">
+              <div class="legal-card-head"><span class="legal-num">03</span><h2>Finalités et utilisation des données</h2></div>
+              <ul class="clean-list">
+                <li><i class="ph-fill ph-check-circle"></i><span>Créer, authentifier et sécuriser votre compte et l’espace privé de votre ferme.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span>Synchroniser automatiquement vos opérations entre téléphone Android, PC Windows et navigateur Web, même après travail hors ligne.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span>Gérer les rôles d’équipe, produire vos alertes urgentes et notifications, et générer vos bilans PDF / Excel (.xlsx).</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span>Réaliser des sauvegardes automatiques nocturnes et acheminer vos e-mails transactionnels essentiels.</span></li>
+              </ul>
+            </article>
+
+            <article class="legal-card reveal" id="article-4">
+              <div class="legal-card-head"><span class="legal-num">04</span><h2>Conformité aux règles sur les données utilisateur des API Google</h2></div>
+              <p>L’utilisation et le transfert vers toute autre application par <strong>Ferméo</strong> des informations reçues des API Google respectent intégralement la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Politique relative aux données utilisateur des services d’API Google</a> (<em>Google API Services User Data Policy</em>), y compris les exigences d’<strong>utilisation limitée</strong> (<em>Limited Use</em>).</p>
+              <div class="legal-callout">
+                <strong>Engagement strict :</strong> Ferméo ne vend jamais vos données personnelles ni vos données utilisateur Google, ne les partage pas avec des courtiers en données, ne les utilise jamais à des fins publicitaires, et ne les exploite pas pour entraîner des modèles d’IA généralisés.
+              </div>
+            </article>
+
+            <article class="legal-card reveal" id="article-5">
+              <div class="legal-card-head"><span class="legal-num">05</span><h2>Partage des données et prestataires techniques</h2></div>
+              <ul class="clean-list">
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Google Firebase Authentication &amp; Hosting :</strong> authentification sécurisée et diffusion de l’application web.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Cloudflare (Workers, D1 et R2) :</strong> API sécurisée, base de données isolée par ferme, photos justificatives et sauvegardes automatiques.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Resend :</strong> e-mails transactionnels et réponses du support depuis <code>contact@ferm-eo.cv</code>.</span></li>
+              </ul>
+            </article>
+
+            <article class="legal-card reveal" id="article-6">
+              <div class="legal-card-head"><span class="legal-num">06</span><h2>Stockage, sécurité et mode hors ligne</h2></div>
+              <ul class="clean-list">
+                <li><i class="ph-fill ph-check-circle"></i><span>Chiffrement en transit via HTTPS / TLS sur tous les appareils.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span>Cloisonnement serveur strict via jetons signés (JWT) et identifiant unique <code>farm_id</code>.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span>Base locale hors ligne isolée par application, effacée automatiquement lors de la suppression du compte.</span></li>
+              </ul>
+            </article>
+
+            <article class="legal-card reveal" id="article-7">
+              <div class="legal-card-head"><span class="legal-num">07</span><h2>Durée de conservation</h2></div>
+              <p>Vos données restent conservées tant que votre compte est actif. Les sauvegardes automatiques sont conservées sur 30 jours glissants et purgées immédiatement lors de la fermeture d’une ferme.</p>
+            </article>
+
+            <article class="legal-card reveal" id="article-8">
+              <div class="legal-card-head"><span class="legal-num">08</span><h2>Vos droits, révocation Google et suppression</h2></div>
+              <ul class="clean-list">
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Suppression autonome immédiate :</strong> dans l’application Ferméo, ouvrez <strong>Paramètres &amp; modules → Zone de danger</strong> pour supprimer votre profil personnel ou fermer définitivement toute votre ferme (données, sauvegardes et sous-domaine).</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Révocation Google :</strong> retirez l’accès Ferméo à tout moment depuis <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>.</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Demande par e-mail :</strong> écrivez à <a href="mailto:contact@ferm-eo.cv">contact@ferm-eo.cv</a> pour toute demande d’exportation ou d’effacement (traitée sous 30 jours maximum).</span></li>
+              </ul>
+            </article>
+
+            <article class="legal-card reveal" id="article-9">
+              <div class="legal-card-head"><span class="legal-num">09</span><h2>Protection des mineurs et évolutions</h2></div>
+              <p>Ferméo est destiné à la gestion professionnelle d’exploitations agricoles et ne vise pas les enfants de moins de 13 ans. Toute mise à jour de cette politique est publiée sur cette page.</p>
+            </article>
+
+            <article class="legal-card reveal" id="article-10">
+              <div class="legal-card-head"><span class="legal-num">10</span><h2>Contact confidentialité</h2></div>
+              <ul class="clean-list">
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Application :</strong> Ferméo (<a href="https://ferm-eo.cv">https://ferm-eo.cv</a>)</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>Éditeur :</strong> Nodexia (<a href="https://nodexia.cv" target="_blank" rel="noopener noreferrer">https://nodexia.cv</a>) — Bukavu, RDC</span></li>
+                <li><i class="ph-fill ph-check-circle"></i><span><strong>E-mail :</strong> <a href="mailto:contact@ferm-eo.cv">contact@ferm-eo.cv</a></span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white">
+        <div class="container">
+          <div class="cta-box reveal">
+            <h2>Une question sur vos données ou votre compte ?</h2>
+            <p>Notre équipe répond directement à toute demande d’information, d’exportation ou de suppression.</p>
+            <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:12px;">
+              <a href="mailto:contact@ferm-eo.cv" class="btn btn-outline-light">contact@ferm-eo.cv</a>
+              <a href="/contact" class="btn btn-outline-light">Formulaire de contact</a>
+              <a href="https://app.ferm-eo.cv" class="btn btn-lime">Ouvrir Ferméo</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div style="display:inline-flex;align-items:center;gap:10px;">
+          <img src="assets/favicon.svg" alt="Ferméo" width="26" height="26" style="border-radius:7px;" />
+          <strong style="font-family:var(--font-display);font-size:17px;color:var(--text);">Ferméo</strong>
+          <span>· Par <a href="https://nodexia.cv" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;color:var(--text);">Nodexia</a></span>
+        </div>
+        <div class="footer-links">
+          <a href="/">Accueil</a>
+          <a href="/fonctionnement">Comment ça marche</a>
+          <a href="/a-propos">À propos</a>
+          <a href="/contact">Contact</a>
+          <a href="/confidentialite">Confidentialité</a>
+          <a href="https://nodexia.cv" target="_blank" rel="noopener noreferrer">Nodexia</a>
+          <a href="https://app.ferm-eo.cv">Connexion</a>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

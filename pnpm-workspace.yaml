@@ -1,0 +1,14 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+
+allowBuilds:
+  '@firebase/util': true
+  core-js: set this to true or false
+  esbuild: true
+  protobufjs: true
+  workerd: true
+
+strictDepBuilds: false
+ignoredBuiltDependencies:
+  - core-js

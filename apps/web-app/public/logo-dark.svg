@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 64" fill="none" role="img" aria-label="Ferméo">
+  <rect x="0" y="6" width="52" height="52" rx="14" fill="#1E3820"/>
+  <path d="M15 44V22.5C15 20.2 16.8 18.5 19 18.5H37V24.5C37 27.2 34.8 29.4 32.1 29.4H22.2V44H15Z" fill="#F3EDE4"/>
+  <path d="M23.8 32.6H34.6C34.6 37.9 30.3 42.2 25 42.2H23.8V32.6Z" fill="#56E048"/>
+  <text x="64" y="42" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#F3EDE4">Ferméo</text>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "projects": {
+    "default": "VOTRE_FIREBASE_PROJECT_ID"
+  },
+  "targets": {
+    "VOTRE_FIREBASE_PROJECT_ID": {
+      "hosting": {
+        "landing": ["fermeo-landing"],
+        "app": ["fermeo-app"]
+      }
+    }
+  }
+}

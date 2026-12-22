@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>Comment ça marche — Ferméo</title>
+    <meta name="description" content="Découvrez étape par étape comment fonctionne le logiciel de gestion agricole Ferméo sur mobile Android, Web et Windows." />
+      <link rel="canonical" href="https://ferm-eo.cv/fonctionnement" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ferméo" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://ferm-eo.cv/fonctionnement" />
+    <meta property="og:title" content="Comment fonctionne Ferméo — Gestion agricole hors ligne et multi-utilisateurs" />
+    <meta property="og:description" content="Découvrez en 4 étapes comment gérer votre ferme à plusieurs avec rôles, suivi vétérinaire, stocks photos et rapports PDF/Excel." />
+    <meta property="og:image" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+    <meta property="og:image:secure_url" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ferméo — Logiciel de gestion agricole hors ligne sur Android, Windows et Web" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Comment fonctionne Ferméo — Gestion agricole hors ligne et multi-utilisateurs" />
+    <meta name="twitter:description" content="Découvrez en 4 étapes comment gérer votre ferme à plusieurs avec rôles, suivi vétérinaire, stocks photos et rapports PDF/Excel." />
+    <meta name="twitter:image" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+  </head>
+  <body>
+    
+    <header class="site-header light-page" id="siteHeader">
+      <div class="nav-inner">
+        <a href="/" class="brand">
+          <img src="assets/favicon.svg" alt="Ferméo" width="34" height="34" style="border-radius: 9px;" />
+          <span>Ferméo</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigation">
+          <a href="/" class="">Accueil</a>
+          <a href="/fonctionnement" class="active">Comment ça marche</a>
+          <a href="/a-propos" class="">À propos</a>
+          <a href="/#telecharger">Télécharger</a>
+          <a href="/contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="https://app.ferm-eo.cv" class="btn" style="min-height:40px;padding:0 18px;">Connexion</a>
+          <a href="https://app.ferm-eo.cv" class="btn btn-lime" style="min-height:40px;padding:0 18px;">Démarrer</a>
+        </div>
+        <button type="button" class="hamburger-btn" id="menuOpenBtn" aria-label="Ouvrir le menu">
+          <i class="ph ph-list" style="font-size: 22px;"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div>
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <a href="/" class="brand" style="color:#F3EDE4;">
+            <img src="assets/favicon.svg" alt="Ferméo" width="32" height="32" style="border-radius:8px;" />
+            <span>Ferméo</span>
+          </a>
+          <button type="button" class="hamburger-btn" id="menuCloseBtn" aria-label="Fermer le menu" style="color:#F3EDE4;">
+            <i class="ph ph-x" style="font-size: 22px;"></i>
+          </button>
+        </div>
+        <div class="mobile-drawer-links">
+          <a href="/">Accueil</a>
+          <a href="/fonctionnement">Comment ça marche</a>
+          <a href="/a-propos">À propos</a>
+          <a href="/#telecharger">Télécharger</a>
+          <a href="/contact">Contact</a>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <a href="https://app.ferm-eo.cv" class="btn btn-lime" style="width:100%;">Ouvrir l’application</a>
+      </div>
+    </div>
+
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Guide de prise en main</span>
+          <h1>Comment fonctionne Ferméo au jour le jour.</h1>
+          <p>En 4 étapes simples, comprenez comment vos données circulent entre le terrain, votre équipe et votre tableau de bord.</p>
+        </div>
+      </section>
+
+      <section class="section section-white">
+        <div class="container split">
+          <div class="reveal">
+            <span class="eyebrow">Étape 01 · Démarrage</span>
+            <h2>Créez votre espace privé en 30 secondes.</h2>
+            <p>
+              Connectez-vous avec Google ou votre adresse e-mail et donnez le nom de votre ferme. Ferméo prépare immédiatement votre espace cloisonné et choisit votre devise (USD, CDF, EUR ou FCFA).
+            </p>
+            <ul class="clean-list">
+              <li><i class="ph-fill ph-check-circle"></i><span>Vos données ne sont jamais mélangées avec celles d’une autre exploitation.</span></li>
+              <li><i class="ph-fill ph-check-circle"></i><span>Un lien d’équipe (ex. <em>votre-ferme.ferm-eo.cv</em>) est créé automatiquement pour inviter vos collaborateurs au bureau.</span></li>
+            </ul>
+          </div>
+          <div class="photo-frame reveal">
+            <img
+              src="https://images.pexels.com/photos/11588032/pexels-photo-11588032.jpeg?auto=compress&cs=tinysrgb&w=1400"
+              onerror="this.src='assets/photo-manager-tablet.jpg'"
+              alt="Agriculteur dans ses parcelles"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split flip">
+          <div class="photo-frame reveal">
+            <img
+              src="https://images.pexels.com/photos/5216150/pexels-photo-5216150.jpeg?auto=compress&cs=tinysrgb&w=1400"
+              onerror="this.src='assets/photo-livestock-mobile.jpg'"
+              alt="Troupeau bovin dans une étable"
+              loading="lazy"
+            />
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Étape 02 · Saisie terrain</span>
+            <h2>Enregistrez ventes, stocks, animaux et soins.</h2>
+            <p>
+              Dans l’application mobile, les 4 actions clés sont en bas de l’écran, et le bouton <strong>Plus</strong> ouvre tous vos autres modules (dépenses, médicaments, clients, commandes et vos modules personnalisés).
+            </p>
+            <ul class="clean-list">
+              <li><i class="ph-fill ph-check-circle"></i><span>Photographiez directement vos produits, animaux et reçus de caisse.</span></li>
+              <li><i class="ph-fill ph-check-circle"></i><span>Détection automatique des doublons sur les clients, articles et boucles d’animaux.</span></li>
+              <li><i class="ph-fill ph-check-circle"></i><span>Chaque vente ou soin vétérinaire ajuste automatiquement vos stocks réels.</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-white">
+        <div class="container split">
+          <div class="reveal">
+            <span class="eyebrow">Étape 03 · Adaptabilité</span>
+            <h2>Créez vos propres modules selon votre ferme.</h2>
+            <p>
+              Chaque exploitation est unique. En plus des rubriques intégrées (élevage, produits, médicaments, ventes, dépenses), vous pouvez créer vos propres modules en deux clics : <em>Pisciculture</em>, <em>Poulailler</em>, <em>Apiculture</em>, <em>Récoltes</em>…
+            </p>
+          </div>
+          <div class="photo-frame reveal">
+            <img
+              src="https://images.pexels.com/photos/29559907/pexels-photo-29559907.jpeg?auto=compress&cs=tinysrgb&w=1400"
+              onerror="this.src='assets/photo-storage-warehouse.jpg'"
+              alt="Récolte agricole sur le terrain"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+
+      <section class="section">
+        <div class="container split flip">
+          <div class="photo-frame reveal">
+            <img
+              src="https://images.pexels.com/photos/31472079/pexels-photo-31472079.jpeg?auto=compress&cs=tinysrgb&w=1400"
+              onerror="this.src='assets/photo-hero-farm.jpg'"
+              alt="Travail d'équipe sur une exploitation agricole"
+              loading="lazy"
+            />
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Étape 04 · Équipe & rapports</span>
+            <h2>Une ferme, plusieurs collaborateurs et des bilans PDF & Excel.</h2>
+            <p>
+              Invitez votre gérant, vos ouvriers ou votre comptable dans la même ferme en un clic. Chacun dispose de son propre compte et de son rôle (Administrateur, Employé ou Lecteur), et vous exportez à tout moment des rapports visuels en PDF ou Excel.
+            </p>
+            <ul class="clean-list">
+              <li><i class="ph-fill ph-check-circle"></i><span>Code d’invitation simple pour ajouter 2, 4 ou 20 personnes à votre ferme.</span></li>
+              <li><i class="ph-fill ph-check-circle"></i><span>Courbes d’évolution et diagrammes circulaires prêts à exporter en PDF et Excel (.xlsx).</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-box reveal">
+            <h2>Voyez par vous-même.</h2>
+            <p>Testez la démonstration sur le Web ou créez directement le compte de votre exploitation.</p>
+            <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:12px;">
+              <a href="https://app.ferm-eo.cv" class="btn btn-lime">Ouvrir Ferméo</a>
+              <a href="/#telecharger" class="btn btn-outline-light">Télécharger l’application</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div style="display:inline-flex;align-items:center;gap:10px;">
+          <img src="assets/favicon.svg" alt="Ferméo" width="26" height="26" style="border-radius:7px;" />
+          <strong style="font-family:var(--font-display);font-size:17px;color:var(--text);">Ferméo</strong>
+          <span>· Par <a href="https://nodexia.cv" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;color:var(--text);">Nodexia</a></span>
+        </div>
+        <div class="footer-links">
+          <a href="/">Accueil</a>
+          <a href="/fonctionnement">Comment ça marche</a>
+          <a href="/a-propos">À propos</a>
+          <a href="/contact">Contact</a>
+          <a href="/confidentialite">Confidentialité</a>
+          <a href="https://nodexia.cv" target="_blank" rel="noopener noreferrer">Nodexia</a>
+          <a href="https://app.ferm-eo.cv">Connexion</a>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+
+  </body>
+</html>

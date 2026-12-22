@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <title>Contact — Ferméo par Nodexia</title>
+    <meta name="description" content="Contactez l’équipe Ferméo / Nodexia pour une démonstration, un accompagnement ou toute question technique." />
+      <link rel="canonical" href="https://ferm-eo.cv/contact" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ferméo" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://ferm-eo.cv/contact" />
+    <meta property="og:title" content="Contacter Ferméo — Équipe Nodexia" />
+    <meta property="og:description" content="Écrivez directement à l’équipe Ferméo / Nodexia pour une démonstration, un accompagnement ou toute question technique." />
+    <meta property="og:image" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+    <meta property="og:image:secure_url" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ferméo — Logiciel de gestion agricole hors ligne sur Android, Windows et Web" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contacter Ferméo — Équipe Nodexia" />
+    <meta name="twitter:description" content="Écrivez directement à l’équipe Ferméo / Nodexia pour une démonstration, un accompagnement ou toute question technique." />
+    <meta name="twitter:image" content="https://ferm-eo.cv/assets/og-fermeo.jpg" />
+  </head>
+  <body>
+    <header class="site-header light-page" id="siteHeader">
+      <div class="nav-inner">
+        <a href="/" class="brand">
+          <img src="assets/favicon.svg" alt="Ferméo" width="34" height="34" style="border-radius: 9px;" />
+          <span>Ferméo</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigation">
+          <a href="/">Accueil</a>
+          <a href="/fonctionnement">Comment ça marche</a>
+          <a href="/a-propos">À propos</a>
+          <a href="/#telecharger">Télécharger</a>
+          <a href="/contact" class="active">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="https://app.ferm-eo.cv" class="btn" style="min-height:40px;padding:0 18px;">Connexion</a>
+          <a href="https://app.ferm-eo.cv" class="btn btn-lime" style="min-height:40px;padding:0 18px;">Démarrer</a>
+        </div>
+        <button type="button" class="hamburger-btn" id="menuOpenBtn" aria-label="Ouvrir le menu">
+          <i class="ph ph-list" style="font-size: 22px;"></i>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div>
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <a href="/" class="brand" style="color:#F3EDE4;">
+            <img src="assets/favicon.svg" alt="Ferméo" width="32" height="32" style="border-radius:8px;" />
+            <span>Ferméo</span>
+          </a>
+          <button type="button" class="hamburger-btn" id="menuCloseBtn" aria-label="Fermer le menu" style="color:#F3EDE4;">
+            <i class="ph ph-x" style="font-size: 22px;"></i>
+          </button>
+        </div>
+        <div class="mobile-drawer-links">
+          <a href="/">Accueil</a>
+          <a href="/fonctionnement">Comment ça marche</a>
+          <a href="/a-propos">À propos</a>
+          <a href="/#telecharger">Télécharger</a>
+          <a href="/contact">Contact</a>
+        </div>
+      </div>
+      <div><a href="https://app.ferm-eo.cv" class="btn btn-lime" style="width:100%;">Ouvrir l’application</a></div>
+    </div>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Écrire à l’équipe</span>
+          <h1>Parlons de votre exploitation.</h1>
+          <p>Une question sur Ferméo, l’installation pour votre équipe ou un besoin spécifique ? Envoyez-nous un message directement ci-dessous.</p>
+        </div>
+      </section>
+
+      <section class="section section-white">
+        <div class="container" style="max-width: 680px;">
+          <form id="contactForm" class="feature-card" style="display:flex;flex-direction:column;gap:14px;">
+            <input id="cName" type="text" required placeholder="Votre nom complet" style="min-height:46px;padding:0 14px;border-radius:12px;border:1px solid var(--border);font-family:inherit;font-size:15px;" />
+            <input id="cEmail" type="email" required placeholder="Votre adresse e-mail" style="min-height:46px;padding:0 14px;border-radius:12px;border:1px solid var(--border);font-family:inherit;font-size:15px;" />
+            <input id="cSubject" type="text" required placeholder="Sujet" style="min-height:46px;padding:0 14px;border-radius:12px;border:1px solid var(--border);font-family:inherit;font-size:15px;" />
+            <textarea id="cMsg" required placeholder="Votre message…" style="min-height:130px;padding:14px;border-radius:12px;border:1px solid var(--border);font-family:inherit;font-size:15px;resize:vertical;"></textarea>
+            <div id="cStatus" style="font-size:14px;font-weight:600;"></div>
+            <div>
+              <button type="submit" class="btn btn-forest" id="cBtn">Envoyer le message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div style="display:inline-flex;align-items:center;gap:10px;">
+          <img src="assets/favicon.svg" alt="Ferméo" width="26" height="26" style="border-radius:7px;" />
+          <strong style="font-family:var(--font-display);font-size:17px;color:var(--text);">Ferméo</strong>
+          <span>· Par <a href="https://nodexia.cv" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;color:var(--text);">Nodexia</a></span>
+        </div>
+        <div class="footer-links">
+          <a href="/">Accueil</a>
+          <a href="/fonctionnement">Comment ça marche</a>
+          <a href="/a-propos">À propos</a>
+          <a href="/contact">Contact</a>
+          <a href="/confidentialite">Confidentialité</a>
+          <a href="https://nodexia.cv" target="_blank" rel="noopener noreferrer">Nodexia</a>
+          <a href="https://app.ferm-eo.cv">Connexion</a>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+    <script>
+      document.getElementById('contactForm').addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const btn = document.getElementById('cBtn');
+        const st = document.getElementById('cStatus');
+        btn.disabled = true;
+        st.style.color = '#506052';
+        st.textContent = 'Envoi en cours…';
+        try {
+          const res = await fetch('https://api.ferm-eo.cv/api/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              name: document.getElementById('cName').value,
+              email: document.getElementById('cEmail').value,
+              subject: document.getElementById('cSubject').value,
+              message: document.getElementById('cMsg').value,
+            }),
+          });
+          if (!res.ok) throw new Error('Erreur réseau');
+          st.style.color = '#1A6B3C';
+          st.textContent = 'Merci ! Votre message a bien été transmis à l’équipe Ferméo.';
+          e.target.reset();
+        } catch {
+          st.style.color = '#B91C1C';
+          st.textContent = 'Envoi impossible pour le moment. Écrivez-nous à contact@ferm-eo.cv.';
+        } finally {
+          btn.disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>

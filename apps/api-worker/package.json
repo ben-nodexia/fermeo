@@ -1,0 +1,21 @@
+{
+  "name": "@fermeo/api-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "migrate:local": "wrangler d1 migrations apply fermeo-db --local",
+    "migrate:remote": "wrangler d1 migrations apply fermeo-db --remote"
+  },
+  "dependencies": {
+    "hono": "^4.13.27",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261216.1",
+    "typescript": "^5.7.3",
+    "wrangler": "^4.176.0"
+  }
+}

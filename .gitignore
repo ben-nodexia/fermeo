@@ -1,0 +1,33 @@
+# Dépendances & caches
+node_modules/
+.pnpm-store/
+.wrangler/
+.firebase/
+*.log
+
+# Fichiers de build lourds (Web, Android, Windows/Rust)
+dist/
+build/
+apps/desktop-tauri/src-tauri/target/
+apps/mobile-capacitor/android/app/build/
+apps/mobile-capacitor/android/.gradle/
+apps/mobile-capacitor/android/build/
+*.apk
+*.aab
+*.exe
+*.msi
+*.zip
+
+# SECRETS (ne jamais publier sur GitHub)
+.env
+.env.local
+apps/web-app/.env
+.dev.vars
+apps/api-worker/.dev.vars
+google-services.json
+**/google-services.json
+keystore.properties
+**/keystore.properties
+*.jks
+*.keystore
+.firebaserc

@@ -1,0 +1,19 @@
+name = "fermeo-subdomain-router"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+BASE_DOMAIN = "ferm-eo.cv"
+FIREBASE_APP_ORIGIN = "https://app.ferm-eo.cv"
+API_ORIGIN = "https://api.ferm-eo.cv"
+
+# Route wildcard configurée dans Cloudflare Dashboard sur la zone ferm-eo.cv :
+# Pattern : *.ferm-eo.cv/*  (en excluant www.ferm-eo.cv, app.ferm-eo.cv et api.ferm-eo.cv)
+[[d1_databases]]
+binding = "DB"
+database_name = "fermeo-db"
+database_id = "91bc06d4-1cc6-4188-8b72-365664a5a692"
+
+[[routes]]
+pattern = "*.ferm-eo.cv/*"
+zone_name = "ferm-eo.cv"

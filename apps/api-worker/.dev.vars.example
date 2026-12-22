@@ -1,0 +1,5 @@
+# Copier en .dev.vars pour le développement local uniquement (ignoré par Git).
+# En production, utiliser : npx wrangler secret put NOM_DU_SECRET
+
+JWT_SECRET=
+FIREBASE_PROJECT_ID=

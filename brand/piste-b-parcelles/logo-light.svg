@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" width="220" height="64" role="img" aria-label="Ferméo">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#1A6B3C"/>
+  <rect x="16" y="15" width="32" height="10" rx="2.5" fill="#F4F2EC"/>
+  <rect x="16" y="29" width="20" height="10" rx="2.5" fill="#F4F2EC"/>
+  <rect x="16" y="43" width="10" height="8" rx="2.5" fill="#F4F2EC"/>
+  <rect x="40" y="29" width="8" height="22" rx="2.5" fill="#F4F2EC" opacity="0.32"/>
+  <text x="76" y="43" font-family="DejaVu Sans, Inter, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#162118">Ferméo</text>
+</svg>

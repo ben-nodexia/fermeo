@@ -1,0 +1,23 @@
+name = "fermeo-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+APP_BASE_DOMAIN = "ferm-eo.cv"
+ALLOWED_ORIGINS = "https://ferm-eo.cv,https://www.ferm-eo.cv,https://app.ferm-eo.cv,https://admin.ferm-eo.cv,https://ferm-eo.web.app,https://ferm-eo-app.web.app,http://localhost:5173,http://localhost,https://localhost,tauri://localhost,http://tauri.localhost,https://tauri.localhost,capacitor://localhost"
+BACKUP_RETENTION_DAYS = "30"
+RESEND_FROM = "Ferméo <contact@ferm-eo.cv>"
+SUPER_ADMIN_EMAILS = "benedictmirindi243@gmail.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fermeo-db"
+database_id = "91bc06d4-1cc6-4188-8b72-365664a5a692"
+migrations_dir = "../../packages/core/migrations"
+
+[[r2_buckets]]
+binding = "STORAGE"
+bucket_name = "fermeo-storage"
+
+[triggers]
+crons = ["0 2 * * *"]
